@@ -1,0 +1,6 @@
+@CodeIT.ERP_HostAddress = http://localhost:5106
+
+GET {{CodeIT.ERP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

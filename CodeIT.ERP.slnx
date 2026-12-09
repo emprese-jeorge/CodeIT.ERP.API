@@ -1,0 +1,16 @@
+
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CodeIT.ERP.API/CodeIT.ERP.API.csproj" />
+    <Project Path="src/CodeIT.ERP.Application/CodeIT.ERP.Application.csproj" />
+    <Project Path="src/CodeIT.ERP.Domain/CodeIT.ERP.Domain.csproj" />
+    <Project Path="src/CodeIT.ERP.Infrastructure/CodeIT.ERP.Infrastructure.csproj" />
+    <Project Path="src/CodeIT.ERP.Shared/CodeIT.ERP.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CodeIT.ERP.API.Tests/CodeIT.ERP.API.Tests.csproj" />
+    <Project Path="tests/CodeIT.ERP.Application.Tests/CodeIT.ERP.Application.Tests.csproj" />
+    <Project Path="tests/CodeIT.ERP.Domain.Tests/CodeIT.ERP.Domain.Tests.csproj" />
+    <Project Path="tests/CodeIT.ERP.Infrastructure.Tests/CodeIT.ERP.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>

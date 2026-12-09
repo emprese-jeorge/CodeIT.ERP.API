@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CodeIT.ERP.Application/1.0.0": {
+        "dependencies": {
+          "CodeIT.ERP.Domain": "1.0.0",
+          "CodeIT.ERP.Shared": "1.0.0"
+        },
+        "runtime": {
+          "CodeIT.ERP.Application.dll": {}
+        }
+      },
+      "CodeIT.ERP.Domain/1.0.0": {
+        "runtime": {
+          "CodeIT.ERP.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "CodeIT.ERP.Shared/1.0.0": {
+        "runtime": {
+          "CodeIT.ERP.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CodeIT.ERP.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CodeIT.ERP.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CodeIT.ERP.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
